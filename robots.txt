@@ -1,0 +1,28 @@
+# Oportunidades ML
+
+Plataforma web que identifica produtos lucrativos para revenda no Mercado Livre e Shopee.
+
+- **756 produtos** mapeados com alta demanda
+- **14 categorias**: Celulares, Casa & Cozinha, Beleza, Moda, Eletrônicos e mais
+- **Calculadora de lucro** com as taxas reais das plataformas
+- **Mapa de fornecedores** com os melhores preços de atacado
+
+## Como publicar no GitHub Pages
+
+1. Crie um repositório no GitHub com o mesmo nome que você quer usar
+2. Envie o conteúdo desta pasta para o repositório (`git init`, `git add .`, `git push`)
+3. No repositório, vá em **Settings → Pages → Source: Deploy from a branch → main**
+4. Seu site ficará no ar em `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO`
+
+## Estrutura
+
+| Pasta/Arquivo | Conteúdo |
+|---|---|
+| `index.html` | Página principal do site |
+| `assets/` | JavaScript e CSS do aplicativo |
+| `manus-storage/` | Imagens e vídeo de produtos |
+| `robots.txt` | Configuração para buscadores |
+
+## Tecnologias
+
+React + Vite (build estático, sem backend). Funciona em qualquer hospedagem estática (GitHub Pages, Netlify, Vercel, Cloudflare Pages).
